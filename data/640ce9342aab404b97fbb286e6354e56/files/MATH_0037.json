@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0037",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Volume of solids",
+  "skill": "Relate scale factor to volume scale factor and percent increase",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "The edge length of a cube is doubled. By what percent does the volume of the cube increase?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "100%"
+    },
+    {
+      "label": "B",
+      "value": "200%"
+    },
+    {
+      "label": "C",
+      "value": "400%"
+    },
+    {
+      "label": "D",
+      "value": "700%"
+    }
+  ],
+  "correct_choice": "D",
+  "answer_value": "700%",
+  "explanation": "Volume scales with the cube of the edge. Doubling gives a factor of 8, so the volume increases by 700% (from 1V to 8V).",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

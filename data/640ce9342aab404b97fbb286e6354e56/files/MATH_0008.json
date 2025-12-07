@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0008",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Circles and distance",
+  "skill": "Find the radius from endpoints of a diameter",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "The endpoints of a diameter of a circle are (2, 3) and (10, 3). What is the radius of the circle?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "3"
+    },
+    {
+      "label": "B",
+      "value": "4"
+    },
+    {
+      "label": "C",
+      "value": "5"
+    },
+    {
+      "label": "D",
+      "value": "8"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "4",
+  "explanation": "The distance between the endpoints is 8, so the radius is 8 ÷ 2 = 4.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

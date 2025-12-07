@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0014",
+  "calculator": true,
+  "topic": "Geometry",
+  "subtopic": "Circle intercepts",
+  "skill": "Find sum of x-intercepts of a circle",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "The equation of a circle is (x - 2)^2 + (y + 1)^2 = 25. What is the sum of the x-intercepts of the circle?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "0"
+    },
+    {
+      "label": "B",
+      "value": "2"
+    },
+    {
+      "label": "C",
+      "value": "4"
+    },
+    {
+      "label": "D",
+      "value": "5"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "4",
+  "explanation": "Set y = 0 to get (x - 2)^2 + 1 = 25, so (x - 2)^2 = 24. The intercepts are 2 ± 2√6, and their sum is 4.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

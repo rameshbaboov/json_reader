@@ -1,0 +1,27 @@
+{
+  "id": "MATH_0089",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Quadrilaterals",
+  "skill": "Use angle sums",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "A quadrilateral has angles measuring 70°, 95°, and 120°. What is the measure of the fourth angle?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "75",
+  "explanation": "Sum of quad = 360. 360 − (70+95+120) = 75.",
+  "review": {
+    "status": "draft",
+    "flags": []
+  },
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  }
+}

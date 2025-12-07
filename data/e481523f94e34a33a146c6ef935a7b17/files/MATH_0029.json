@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0029",
+  "calculator": true,
+  "topic": "Geometry",
+  "subtopic": "Circles and area",
+  "skill": "Relate percentage change in radius to percentage change in area",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "The radius of a circle is increased by 20%. By what percent does the area of the circle increase?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "20%"
+    },
+    {
+      "label": "B",
+      "value": "40%"
+    },
+    {
+      "label": "C",
+      "value": "44%"
+    },
+    {
+      "label": "D",
+      "value": "64%"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "44%",
+  "explanation": "Area is proportional to r^2, so the new area factor is (1.2)^2 = 1.44, which is a 44% increase.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

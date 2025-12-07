@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0146",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Absolute value inequalities",
+  "skill": "Solve absolute value inequalities and interpret interval length",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "inequalities"
+  ],
+  "stem": "What is the length of the solution interval of the inequality |x − 2| < 5?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "5"
+    },
+    {
+      "label": "B",
+      "value": "7"
+    },
+    {
+      "label": "C",
+      "value": "9"
+    },
+    {
+      "label": "D",
+      "value": "10"
+    }
+  ],
+  "correct_choice": "D",
+  "answer_value": "10",
+  "explanation": "|x − 2| < 5 ⇒ −5 < x − 2 < 5 ⇒ −3 < x < 7, interval length = 7 − (−3) = 10.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "MATH_0225",
+  "calculator": false,
+  "topic": "Coordinate Geometry",
+  "subtopic": "Slope",
+  "skill": "Compute slope",
+  "difficulty": "easy",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Find the slope of the line through (2,5) and (6,13).",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "2",
+  "explanation": "(13−5)/(6−2)=8/4=2.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-24"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

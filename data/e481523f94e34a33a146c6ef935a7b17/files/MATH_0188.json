@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0188",
+  "calculator": true,
+  "topic": "Statistics",
+  "subtopic": "Mean",
+  "skill": "Find missing value",
+  "difficulty": "medium",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "The mean of 6, 8, 10, and x is 9. What is x?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "10"
+    },
+    {
+      "label": "B",
+      "value": "12"
+    },
+    {
+      "label": "C",
+      "value": "14"
+    },
+    {
+      "label": "D",
+      "value": "16"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "12",
+  "explanation": "Sum=36, known=24 so x=12.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

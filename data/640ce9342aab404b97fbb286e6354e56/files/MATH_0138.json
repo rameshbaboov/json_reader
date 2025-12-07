@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0138",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Radicals",
+  "skill": "Simplify radical",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Simplify: √72.",
+  "choices": [
+    {
+      "label": "A",
+      "value": "6√2"
+    },
+    {
+      "label": "B",
+      "value": "12√2"
+    },
+    {
+      "label": "C",
+      "value": "3√8"
+    },
+    {
+      "label": "D",
+      "value": "4√3"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "6√2",
+  "explanation": "",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

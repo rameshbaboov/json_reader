@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0056",
+  "calculator": false,
+  "topic": "Functions",
+  "subtopic": "Evaluating functions",
+  "skill": "Evaluate a quadratic function at a point",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "functions"
+  ],
+  "stem": "If f(x) = 4x^2 − 3x + 1, what is f(−2)?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "19"
+    },
+    {
+      "label": "B",
+      "value": "23"
+    },
+    {
+      "label": "C",
+      "value": "27"
+    },
+    {
+      "label": "D",
+      "value": "33"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "23",
+  "explanation": "f(−2) = 4(−2)^2 − 3(−2) + 1 = 4·4 + 6 + 1 = 23.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

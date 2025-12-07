@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0206",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Absolute value inequalities",
+  "skill": "Solve absolute value inequalities",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "inequalities"
+  ],
+  "stem": "Solve the inequality |x − 4| ≥ 7. Which of the following describes the solution set?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "x ≥ 11"
+    },
+    {
+      "label": "B",
+      "value": "x ≤ −3"
+    },
+    {
+      "label": "C",
+      "value": "x ≤ −3 or x ≥ 11"
+    },
+    {
+      "label": "D",
+      "value": "−3 < x < 11"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "x ≤ −3 or x ≥ 11",
+  "explanation": "|x − 4| ≥ 7 ⇒ x − 4 ≥ 7 or x − 4 ≤ −7 ⇒ x ≥ 11 or x ≤ −3.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

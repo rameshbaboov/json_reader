@@ -1,0 +1,27 @@
+{
+  "id": "MATH_0084",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Triangles",
+  "skill": "Use triangle inequality",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Two sides of a triangle measure 5 and 11. What is the greatest possible integer length of the third side?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "15",
+  "explanation": "5 + 11 > x → x < 16. Largest integer < 16 is 15.",
+  "review": {
+    "status": "draft",
+    "flags": []
+  },
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  }
+}

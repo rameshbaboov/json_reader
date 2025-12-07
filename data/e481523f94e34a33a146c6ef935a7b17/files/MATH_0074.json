@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0074",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Sequences",
+  "skill": "Find nth term of an arithmetic sequence",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "In an arithmetic sequence, the first term is 12 and the common difference is −3. What is a₆?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "−3"
+    },
+    {
+      "label": "B",
+      "value": "−6"
+    },
+    {
+      "label": "C",
+      "value": "3"
+    },
+    {
+      "label": "D",
+      "value": "−9"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "−3",
+  "explanation": "a₆ = a₁ + (6 − 1)d = 12 + 5(−3) = 12 − 15 = −3.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

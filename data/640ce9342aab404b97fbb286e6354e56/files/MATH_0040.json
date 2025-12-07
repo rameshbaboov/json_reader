@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0040",
+  "calculator": false,
+  "topic": "Functions",
+  "subtopic": "Modeling from a table",
+  "skill": "Recognize a quadratic pattern from tabular data",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "The function f satisfies the values in the table below:\n\nx: 0 1 2 3\nf(x): 2 5 10 17\n\nWhich of the following could be f(x)?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "f(x) = x^2 + x + 2"
+    },
+    {
+      "label": "B",
+      "value": "f(x) = x^2 + 2x + 2"
+    },
+    {
+      "label": "C",
+      "value": "f(x) = 2x^2 + x + 1"
+    },
+    {
+      "label": "D",
+      "value": "f(x) = 2x^2 + 2"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "x^2 + 2x + 2",
+  "explanation": "For f(x) = x^2 + 2x + 2, f(0) = 2, f(1) = 5, f(2) = 10, and f(3) = 17, matching the table.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

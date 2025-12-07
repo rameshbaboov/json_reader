@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0033",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Rational functions",
+  "skill": "Determine restrictions on the domain of a rational function",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "The function f is defined by f(x) = (x + 4) / (x^2 − 5x + 6). For which of the following values of x is f(x) NOT defined?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "0"
+    },
+    {
+      "label": "B",
+      "value": "1"
+    },
+    {
+      "label": "C",
+      "value": "2"
+    },
+    {
+      "label": "D",
+      "value": "4"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "2",
+  "explanation": "The denominator is zero when x^2 − 5x + 6 = (x − 2)(x − 3) = 0, so x = 2 or 3 are excluded; only 2 appears in the choices.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

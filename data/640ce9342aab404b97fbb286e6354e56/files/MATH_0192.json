@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0192",
+  "calculator": false,
+  "topic": "Functions",
+  "subtopic": "Transformations",
+  "skill": "Shift graphs",
+  "difficulty": "medium",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "g(x)=f(x)+6 represents which transformation?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "Up 6"
+    },
+    {
+      "label": "B",
+      "value": "Down 6"
+    },
+    {
+      "label": "C",
+      "value": "Left 6"
+    },
+    {
+      "label": "D",
+      "value": "Right 6"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "Up 6",
+  "explanation": "+6 shifts up.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

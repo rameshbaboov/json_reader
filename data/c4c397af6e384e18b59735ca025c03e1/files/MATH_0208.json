@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0208",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Systems of equations",
+  "skill": "Solve systems by elimination",
+  "difficulty": "medium",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "systems"
+  ],
+  "stem": "Solve the system: 2x + y = 8 and 3x − y = 7. What is the value of y?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "2",
+  "explanation": "Add equations: (2x + y) + (3x − y) = 8 + 7 ⇒ 5x = 15 ⇒ x = 3. Then 2·3 + y = 8 ⇒ y = 2.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

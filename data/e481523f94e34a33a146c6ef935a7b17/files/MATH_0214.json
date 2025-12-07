@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0214",
+  "calculator": false,
+  "topic": "Coordinate Geometry",
+  "subtopic": "Parallel and perpendicular lines",
+  "skill": "Write equation of line perpendicular to a given line",
+  "difficulty": "medium",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "coordinate"
+  ],
+  "stem": "The line ℓ has equation 2y − 4x = 6. Which equation represents a line perpendicular to ℓ and passing through the point (0, 5)?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "y = 2x + 5"
+    },
+    {
+      "label": "B",
+      "value": "y = −2x + 5"
+    },
+    {
+      "label": "C",
+      "value": "y = (1/2)x + 5"
+    },
+    {
+      "label": "D",
+      "value": "y = −(1/2)x + 5"
+    }
+  ],
+  "correct_choice": "D",
+  "answer_value": "y = −(1/2)x + 5",
+  "explanation": "ℓ: 2y = 4x + 6 ⇒ y = 2x + 3, slope 2. Perpendicular slope is −1/2. Through (0, 5): y = −(1/2)x + 5.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

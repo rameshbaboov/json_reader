@@ -1,0 +1,29 @@
+{
+  "id": "MATH_0023",
+  "calculator": true,
+  "topic": "Problem Solving and Data Analysis",
+  "subtopic": "Linear models",
+  "skill": "Form and solve a linear equation from a verbal description",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "A car rental company charges a flat fee of $25 plus $0.20 per mile driven. If the total charge for a rental is $61, how many miles were driven?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "180",
+  "explanation": "25 + 0.20m = 61, so 0.20m = 36 and m = 36 ÷ 0.20 = 180 miles.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

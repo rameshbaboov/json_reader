@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0054",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Interior angles",
+  "skill": "Use sum of interior angles of polygons",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "geometry"
+  ],
+  "stem": "What is the sum of the interior angles, in degrees, of a polygon with 9 sides?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "1260",
+  "explanation": "Sum of interior angles of an n-gon is (n − 2)·180. For n = 9, sum = 7·180 = 1260 degrees.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

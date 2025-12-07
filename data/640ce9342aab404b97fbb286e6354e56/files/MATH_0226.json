@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0226",
+  "calculator": true,
+  "topic": "Geometry",
+  "subtopic": "Area",
+  "skill": "Find area of a circle",
+  "difficulty": "easy",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "geometry"
+  ],
+  "stem": "A circle has radius 9. What is its area?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "18π"
+    },
+    {
+      "label": "B",
+      "value": "36π"
+    },
+    {
+      "label": "C",
+      "value": "81π"
+    },
+    {
+      "label": "D",
+      "value": "162π"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "81π",
+  "explanation": "π*9²=81π.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-24"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

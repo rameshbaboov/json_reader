@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0081",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Linear equations",
+  "skill": "Solve for a variable in a fractional equation",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Solve for x: (3x − 4)/5 = (x + 2)/3.",
+  "choices": [
+    {
+      "label": "A",
+      "value": "11/2"
+    },
+    {
+      "label": "B",
+      "value": "5"
+    },
+    {
+      "label": "C",
+      "value": "17/3"
+    },
+    {
+      "label": "D",
+      "value": "7/2"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "11/2",
+  "explanation": "Cross-multiply: 3(3x − 4) = 5(x + 2) → 9x − 12 = 5x + 10 → 4x = 22 → x = 11/2.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0110",
+  "calculator": true,
+  "topic": "Statistics",
+  "subtopic": "Mean and total",
+  "skill": "Relate mean to total sum",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "statistics"
+  ],
+  "stem": "The average (arithmetic mean) of 6 test scores is 82. After one additional test is taken, the average of the 7 scores becomes 84. What was the score on the seventh test?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "84"
+    },
+    {
+      "label": "B",
+      "value": "86"
+    },
+    {
+      "label": "C",
+      "value": "92"
+    },
+    {
+      "label": "D",
+      "value": "96"
+    }
+  ],
+  "correct_choice": "D",
+  "answer_value": "96",
+  "explanation": "Original total: 6·82 = 492. New total: 7·84 = 588. Seventh score: 588 − 492 = 96.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

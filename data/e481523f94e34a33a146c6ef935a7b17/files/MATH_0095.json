@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0095",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Quadratic functions",
+  "skill": "Find vertex by completing the square",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "What is the vertex of y = x^2 − 8x + 3?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "(4, −13)"
+    },
+    {
+      "label": "B",
+      "value": "(-4, −13)"
+    },
+    {
+      "label": "C",
+      "value": "(4, −5)"
+    },
+    {
+      "label": "D",
+      "value": "(-4, −5)"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "(4, −13)",
+  "explanation": "Rewrite y = x^2 − 8x + 3 as y = (x − 4)^2 − 16 + 3 = (x − 4)^2 − 13, so the vertex is (4, −13).",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0009",
+  "calculator": false,
+  "topic": "Coordinate Geometry",
+  "subtopic": "Slopes of perpendicular lines",
+  "skill": "Find the slope of a line perpendicular to a given line",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "Line m has equation 3x - 4y = 7. What is the slope of a line perpendicular to line m?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "3/4"
+    },
+    {
+      "label": "B",
+      "value": "-3/4"
+    },
+    {
+      "label": "C",
+      "value": "4/3"
+    },
+    {
+      "label": "D",
+      "value": "-4/3"
+    }
+  ],
+  "correct_choice": "D",
+  "answer_value": "-4/3",
+  "explanation": "Line m has slope 3/4, so a perpendicular line has slope -4/3.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

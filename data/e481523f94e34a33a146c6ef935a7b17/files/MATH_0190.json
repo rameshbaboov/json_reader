@@ -1,0 +1,27 @@
+{
+  "id": "MATH_0190",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Systems",
+  "skill": "Solve system by substitution",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Solve: x+2y=10 and 3x−y=4. What is x?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "2",
+  "explanation": "Solve system → x=2.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

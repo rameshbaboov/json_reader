@@ -1,0 +1,29 @@
+{
+  "id": "MATH_0039",
+  "calculator": true,
+  "topic": "Algebra",
+  "subtopic": "Radical equations",
+  "skill": "Solve an equation involving a square root and check extraneous solutions",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "Solve for x: √(x + 1) = x − 3.",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "8",
+  "explanation": "x − 3 ≥ 0, so x ≥ 3. Squaring gives x + 1 = x^2 − 6x + 9, or x^2 − 7x + 8 = 0, with solutions x = 1 and x = 8. Only x = 8 satisfies x ≥ 3 and the original equation.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

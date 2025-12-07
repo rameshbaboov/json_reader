@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0002",
+  "calculator": true,
+  "topic": "Algebra",
+  "subtopic": "Quadratic functions",
+  "skill": "Find the minimum value of a quadratic function",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "For the function f(x) = x^2 - 6x + 5, what is the minimum value of f(x)?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "-4"
+    },
+    {
+      "label": "B",
+      "value": "-1"
+    },
+    {
+      "label": "C",
+      "value": "0"
+    },
+    {
+      "label": "D",
+      "value": "4"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "-4",
+  "explanation": "Rewrite as f(x) = (x - 3)^2 - 4, so the minimum value is -4.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

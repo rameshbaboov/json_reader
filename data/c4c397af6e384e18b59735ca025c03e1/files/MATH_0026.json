@@ -1,0 +1,29 @@
+{
+  "id": "MATH_0026",
+  "calculator": true,
+  "topic": "Problem Solving and Data Analysis",
+  "subtopic": "Systems from money context",
+  "skill": "Write and solve a system to model coin counts and value",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "A jar contains only quarters and dimes. There are 30 coins in the jar with a total value of $6.30. How many quarters are in the jar?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "22",
+  "explanation": "Let q be quarters and d be dimes: q + d = 30 and 25q + 10d = 630. Solving gives q = 22.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

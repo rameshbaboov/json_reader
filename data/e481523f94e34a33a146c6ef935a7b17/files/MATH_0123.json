@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0123",
+  "calculator": false,
+  "topic": "Functions",
+  "subtopic": "Evaluation",
+  "skill": "Evaluate composite function",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "If f(x)=x^2−1 and g(x)=2x+3, find f(g(2)).",
+  "choices": [
+    {
+      "label": "A",
+      "value": "24"
+    },
+    {
+      "label": "B",
+      "value": "25"
+    },
+    {
+      "label": "C",
+      "value": "28"
+    },
+    {
+      "label": "D",
+      "value": "30"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "24",
+  "explanation": "",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

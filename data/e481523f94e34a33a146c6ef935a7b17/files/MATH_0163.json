@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0163",
+  "calculator": true,
+  "topic": "Problem Solving and Data Analysis",
+  "subtopic": "Percent change",
+  "skill": "Find original value given a percent decrease",
+  "difficulty": "medium",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "percent"
+  ],
+  "stem": "After a 20% discount, the price of a jacket is $80. What was its original price, in dollars?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "100",
+  "explanation": "0.80·x = 80 ⇒ x = 80/0.8 = 100.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

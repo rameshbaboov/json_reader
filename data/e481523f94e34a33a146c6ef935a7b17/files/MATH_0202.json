@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0202",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Triangles",
+  "skill": "Use angle sum in triangles",
+  "difficulty": "easy",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "geometry"
+  ],
+  "stem": "In an isosceles triangle, the vertex angle is 40°. What is the measure of each base angle?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "40°"
+    },
+    {
+      "label": "B",
+      "value": "60°"
+    },
+    {
+      "label": "C",
+      "value": "70°"
+    },
+    {
+      "label": "D",
+      "value": "80°"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "70",
+  "explanation": "Sum of angles is 180°. Remaining 140° split equally: 140°/2 = 70°.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

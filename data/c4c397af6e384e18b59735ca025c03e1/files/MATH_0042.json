@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0042",
+  "calculator": true,
+  "topic": "Problem Solving and Data Analysis",
+  "subtopic": "Mixture problems",
+  "skill": "Create and solve a system from a mixture context",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "mixture",
+    "system"
+  ],
+  "stem": "A chemist needs 40 liters of a 25% acid solution. She has only a 10% acid solution and a 40% acid solution. If she uses x liters of the 10% solution and the rest from the 40% solution, how many liters of the 10% solution should she use?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "8"
+    },
+    {
+      "label": "B",
+      "value": "10"
+    },
+    {
+      "label": "C",
+      "value": "16"
+    },
+    {
+      "label": "D",
+      "value": "20"
+    }
+  ],
+  "correct_choice": "D",
+  "answer_value": "20",
+  "explanation": "Let x be liters of 10% and 40 − x be liters of 40%. Then 0.10x + 0.40(40 − x) = 0.25·40. Solving gives x = 20.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

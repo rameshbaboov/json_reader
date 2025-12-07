@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0101",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Systems with parameters",
+  "skill": "Determine parameter for infinitely many solutions",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "systems"
+  ],
+  "stem": "The system 3x − 2y = 5 and 6x − 4y = k has infinitely many solutions. What is the value of k?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "5"
+    },
+    {
+      "label": "B",
+      "value": "10"
+    },
+    {
+      "label": "C",
+      "value": "12"
+    },
+    {
+      "label": "D",
+      "value": "15"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "10",
+  "explanation": "Multiplying the first equation by 2 gives 6x − 4y = 10, so k must be 10.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

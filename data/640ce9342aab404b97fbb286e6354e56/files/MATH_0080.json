@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0080",
+  "calculator": true,
+  "topic": "Geometry",
+  "subtopic": "Area",
+  "skill": "Find area of triangle using coordinates",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "What is the area of the triangle with vertices (0, 0), (8, 0), and (8, 6)?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "24"
+    },
+    {
+      "label": "B",
+      "value": "48"
+    },
+    {
+      "label": "C",
+      "value": "30"
+    },
+    {
+      "label": "D",
+      "value": "60"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "24",
+  "explanation": "Right triangle: (1/2)·8·6 = 24.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

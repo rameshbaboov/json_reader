@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0117",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Factoring and roots",
+  "skill": "Relate roots to factored form",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "quadratic"
+  ],
+  "stem": "A quadratic function has zeros at x = −2 and x = 5 and has leading coefficient 3. Which is its equation?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "y = 3(x + 2)(x − 5)"
+    },
+    {
+      "label": "B",
+      "value": "y = 3(x − 2)(x + 5)"
+    },
+    {
+      "label": "C",
+      "value": "y = (x + 2)(x − 5)"
+    },
+    {
+      "label": "D",
+      "value": "y = 3(x + 2)(x + 5)"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "y = 3(x + 2)(x − 5)",
+  "explanation": "If zeros are −2 and 5, factors are (x + 2) and (x − 5), scaled by 3.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0106",
+  "calculator": false,
+  "topic": "Coordinate Geometry",
+  "subtopic": "Line equation",
+  "skill": "Find equation of line through a point with given slope",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "coordinate"
+  ],
+  "stem": "A line with slope −3 passes through the point (2, 5). Which is its equation?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "y − 5 = −3(x − 2)"
+    },
+    {
+      "label": "B",
+      "value": "y + 5 = −3(x + 2)"
+    },
+    {
+      "label": "C",
+      "value": "y = −3x + 11"
+    },
+    {
+      "label": "D",
+      "value": "y = −3x − 1"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "y − 5 = −3(x − 2)",
+  "explanation": "Point-slope form: y − y₁ = m(x − x₁) with m = −3, (x₁, y₁) = (2, 5).",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0085",
+  "calculator": true,
+  "topic": "Algebra",
+  "subtopic": "Systems",
+  "skill": "Solve system using elimination",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Solve the system: 4x + y = 22 and 2x − y = 2.",
+  "choices": [
+    {
+      "label": "A",
+      "value": "x = 3, y = 10"
+    },
+    {
+      "label": "B",
+      "value": "x = 4, y = 6"
+    },
+    {
+      "label": "C",
+      "value": "x = 5, y = 2"
+    },
+    {
+      "label": "D",
+      "value": "x = 6, y = −2"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "x = 4, y = 6",
+  "explanation": "Add the equations: (4x + y) + (2x − y) = 22 + 2 → 6x = 24 → x = 4, then 4x + y = 22 gives y = 6.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0115",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Special right triangles",
+  "skill": "Use 45-45-90 triangle relationships",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "right-triangle"
+  ],
+  "stem": "In a 45°-45°-90° triangle, the hypotenuse is 10√2. What is the length of each leg?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "5"
+    },
+    {
+      "label": "B",
+      "value": "10"
+    },
+    {
+      "label": "C",
+      "value": "5√2"
+    },
+    {
+      "label": "D",
+      "value": "10√2"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "10",
+  "explanation": "Hypotenuse = leg·√2. So leg = (10√2)/√2 = 10.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

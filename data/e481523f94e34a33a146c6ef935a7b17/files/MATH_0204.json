@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0204",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Quadratics",
+  "skill": "Solve quadratic by factoring",
+  "difficulty": "medium",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "quadratic"
+  ],
+  "stem": "Solve the equation x^2 + 5x − 24 = 0.",
+  "choices": [
+    {
+      "label": "A",
+      "value": "x = −8 or x = 3"
+    },
+    {
+      "label": "B",
+      "value": "x = −3 or x = 8"
+    },
+    {
+      "label": "C",
+      "value": "x = −4 or x = 6"
+    },
+    {
+      "label": "D",
+      "value": "x = −6 or x = 4"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "-8,3",
+  "explanation": "x^2 + 5x − 24 = (x + 8)(x − 3). Set each factor to 0: x = −8 or x = 3.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

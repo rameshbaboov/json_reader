@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0167",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Absolute value equations",
+  "skill": "Solve absolute value equations",
+  "difficulty": "medium",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "absolute-value"
+  ],
+  "stem": "Solve for x: |2x + 3| = 9. Enter both solutions separated by a comma.",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "3,-6",
+  "explanation": "2x + 3 = 9 ⇒ x = 3; 2x + 3 = −9 ⇒ x = −6.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

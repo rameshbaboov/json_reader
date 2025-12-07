@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0119",
+  "calculator": true,
+  "topic": "Problem Solving and Data Analysis",
+  "subtopic": "Probability",
+  "skill": "Compute probability of at least one success with replacement",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "probability"
+  ],
+  "stem": "A box contains 3 red and 5 blue balls. One ball is chosen at random, replaced, and then a second ball is chosen. What is the probability that at least one of the two balls chosen is red?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "39/64",
+  "explanation": "P(no red) = (5/8)(5/8) = 25/64. So P(at least one red) = 1 − 25/64 = 39/64.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

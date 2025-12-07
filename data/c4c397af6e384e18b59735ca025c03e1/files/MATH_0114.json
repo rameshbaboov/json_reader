@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0114",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Inequalities",
+  "skill": "Count integer solutions to an inequality",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "inequality"
+  ],
+  "stem": "How many integers x satisfy −3 < 2x + 1 ≤ 10?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "6",
+  "explanation": "−3 < 2x + 1 ≤ 10 → −4 < 2x ≤ 9 → −2 < x ≤ 4.5. Integer values are −1, 0, 1, 2, 3, 4 (6 integers).",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

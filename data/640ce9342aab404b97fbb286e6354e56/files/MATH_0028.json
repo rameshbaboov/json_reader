@@ -1,0 +1,29 @@
+{
+  "id": "MATH_0028",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Systems of inequalities",
+  "skill": "Count integer solutions in a feasible region",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "How many ordered pairs (x, y) of integers satisfy all of the following conditions? x + 2y ≤ 7, x ≥ 1, and y ≥ 0.",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "16",
+  "explanation": "For y = 0, x = 1 to 7 (7 solutions); y = 1, x = 1 to 5 (5); y = 2, x = 1 to 3 (3); y = 3, x = 1 (1). Total 7 + 5 + 3 + 1 = 16.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

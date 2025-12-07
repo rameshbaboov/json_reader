@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0145",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Right triangles",
+  "skill": "Apply the Pythagorean theorem",
+  "difficulty": "medium",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "geometry"
+  ],
+  "stem": "A right triangle has legs of lengths 9 and 40. What is the length of the hypotenuse?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "41"
+    },
+    {
+      "label": "B",
+      "value": "42"
+    },
+    {
+      "label": "C",
+      "value": "49"
+    },
+    {
+      "label": "D",
+      "value": "51"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "41",
+  "explanation": "Hypotenuse = √(9² + 40²) = √(81 + 1600) = √1681 = 41.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

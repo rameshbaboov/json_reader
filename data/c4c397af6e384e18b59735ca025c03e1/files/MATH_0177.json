@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0177",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Logarithms (extension)",
+  "skill": "Evaluate a logarithm using powers of 10",
+  "difficulty": "medium",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "logarithms"
+  ],
+  "stem": "What is the value of log₁₀(0.01)?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "−3"
+    },
+    {
+      "label": "B",
+      "value": "−2"
+    },
+    {
+      "label": "C",
+      "value": "2"
+    },
+    {
+      "label": "D",
+      "value": "10"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "-2",
+  "explanation": "0.01 = 10^−2, so log₁₀(0.01) = −2.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

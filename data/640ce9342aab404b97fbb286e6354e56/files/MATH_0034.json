@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0034",
+  "calculator": false,
+  "topic": "Functions",
+  "subtopic": "Inverse functions",
+  "skill": "Find the inverse of a linear function",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "If f(x) = (3x − 4) / 5, which of the following is f^{-1}(x)?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "(5x − 4) / 3"
+    },
+    {
+      "label": "B",
+      "value": "(5x + 4) / 3"
+    },
+    {
+      "label": "C",
+      "value": "(3x + 4) / 5"
+    },
+    {
+      "label": "D",
+      "value": "(3x − 4) / 5"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "(5x + 4) / 3",
+  "explanation": "Set y = (3x − 4)/5, then 5y = 3x − 4, so x = (5y + 4)/3. Thus f^{-1}(x) = (5x + 4)/3.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

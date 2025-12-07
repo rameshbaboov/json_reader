@@ -1,0 +1,27 @@
+{
+  "id": "MATH_0073",
+  "calculator": true,
+  "topic": "Algebra",
+  "subtopic": "Systems",
+  "skill": "Solve 3-variable system",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Solve the system: x + y + z = 12, x − y = 4, y + z = 6. What is x?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "11",
+  "explanation": "x−y=4 → y=x−4. Substitute into y+z=6 and full system.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

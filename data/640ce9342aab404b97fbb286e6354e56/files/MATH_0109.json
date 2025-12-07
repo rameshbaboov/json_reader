@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0109",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Area and perimeter",
+  "skill": "Relate area and perimeter in rectangles",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "geometry"
+  ],
+  "stem": "A rectangle has perimeter 38 meters and width 8 meters. What is its area, in square meters?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "88",
+  "explanation": "Perimeter 2(L + 8) = 38 gives L + 8 = 19, so L = 11. Area = 11·8 = 88.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

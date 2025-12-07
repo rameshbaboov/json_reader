@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0021",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Quadratic equations",
+  "skill": "Use relationships between coefficients and roots",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "For the quadratic equation 3x^2 - 7x - 6 = 0, what is the product of its solutions?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "-6"
+    },
+    {
+      "label": "B",
+      "value": "-2"
+    },
+    {
+      "label": "C",
+      "value": "2"
+    },
+    {
+      "label": "D",
+      "value": "6"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "-2",
+  "explanation": "For ax^2 + bx + c = 0, the product of the roots is c/a = -6/3 = -2.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

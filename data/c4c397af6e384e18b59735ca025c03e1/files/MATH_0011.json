@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0011",
+  "calculator": false,
+  "topic": "Statistics",
+  "subtopic": "Mean of a data set",
+  "skill": "Relate mean of a set before and after adding a value",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "The mean of 4 numbers is 8. When a fifth number equal to 2k is added, the mean of the 5 numbers is 10. What is the value of k?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "7"
+    },
+    {
+      "label": "B",
+      "value": "8"
+    },
+    {
+      "label": "C",
+      "value": "9"
+    },
+    {
+      "label": "D",
+      "value": "10"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "9",
+  "explanation": "The original sum is 4 × 8 = 32. With 2k added, (32 + 2k) / 5 = 10, so 32 + 2k = 50 and k = 9.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

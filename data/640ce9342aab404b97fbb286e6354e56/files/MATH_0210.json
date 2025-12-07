@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0210",
+  "calculator": true,
+  "topic": "Geometry",
+  "subtopic": "Composite area",
+  "skill": "Find area of composite figures",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "geometry"
+  ],
+  "stem": "A rectangle has length 10 and width 8. A semicircle with diameter 8 is attached along one side of length 8. What is the total area of the figure in terms of π?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "80 + 4π"
+    },
+    {
+      "label": "B",
+      "value": "80 + 8π"
+    },
+    {
+      "label": "C",
+      "value": "40 + 8π"
+    },
+    {
+      "label": "D",
+      "value": "40 + 16π"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "80 + 8π",
+  "explanation": "Rectangle area = 10·8 = 80. Semicircle radius = 4, area = (1/2)π·4^2 = 8π. Total = 80 + 8π.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

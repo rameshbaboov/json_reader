@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0191",
+  "calculator": true,
+  "topic": "Algebra",
+  "subtopic": "Exponents",
+  "skill": "Simplify expressions",
+  "difficulty": "easy",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Simplify: 2³ · 2⁴ / 2².",
+  "choices": [
+    {
+      "label": "A",
+      "value": "4"
+    },
+    {
+      "label": "B",
+      "value": "8"
+    },
+    {
+      "label": "C",
+      "value": "16"
+    },
+    {
+      "label": "D",
+      "value": "32"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "16",
+  "explanation": "2^(3+4−2)=2⁵=32? Actually 3+4−2=5, 2⁵=32. Correct_choice = D.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

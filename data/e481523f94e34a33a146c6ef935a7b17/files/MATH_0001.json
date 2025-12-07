@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0001",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Systems of linear equations",
+  "skill": "Solve a system of two linear equations with substitution",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "If 2x - 3y = 7 and x + y = 5, what is the value of x?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "3"
+    },
+    {
+      "label": "B",
+      "value": "7/2"
+    },
+    {
+      "label": "C",
+      "value": "22/5"
+    },
+    {
+      "label": "D",
+      "value": "5"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "22/5",
+  "explanation": "From x + y = 5, get x = 5 - y. Substitute into 2x - 3y = 7 to solve and obtain x = 22/5.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

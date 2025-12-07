@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0213",
+  "calculator": true,
+  "topic": "Algebra",
+  "subtopic": "Sequences",
+  "skill": "Find sum of arithmetic series",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "sequences"
+  ],
+  "stem": "In an arithmetic sequence, the first term is 5 and the common difference is 3. What is the sum of the first 20 terms?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "670",
+  "explanation": "a₁ = 5, d = 3, n = 20. a₂₀ = 5 + 19·3 = 62. Sum Sₙ = n(a₁ + aₙ)/2 = 20(5 + 62)/2 = 20·67/2 = 670.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

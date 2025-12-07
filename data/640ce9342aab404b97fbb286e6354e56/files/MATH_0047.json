@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0047",
+  "calculator": false,
+  "topic": "Functions",
+  "subtopic": "Linear function interpretation",
+  "skill": "Interpret slope and intercept in context",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "functions"
+  ],
+  "stem": "The function C(t) = 35t + 50 represents the cost, in dollars, of renting a machine for t hours. What does the number 50 represent in this context?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "The cost per hour."
+    },
+    {
+      "label": "B",
+      "value": "The initial fixed fee."
+    },
+    {
+      "label": "C",
+      "value": "The cost for 35 hours."
+    },
+    {
+      "label": "D",
+      "value": "The discount applied at the end."
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "Initial fixed fee",
+  "explanation": "C(t) = 35t + 50 has slope 35 (cost per hour) and y-intercept 50, the fixed cost before any hours are used.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

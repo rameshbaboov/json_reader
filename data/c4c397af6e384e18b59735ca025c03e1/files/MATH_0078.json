@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0078",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Factoring",
+  "skill": "Factor common binomial",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Factor completely: 6x^2 − 15x.",
+  "choices": [
+    {
+      "label": "A",
+      "value": "3x(2x − 5)"
+    },
+    {
+      "label": "B",
+      "value": "6x(x − 5)"
+    },
+    {
+      "label": "C",
+      "value": "3(x − 5)"
+    },
+    {
+      "label": "D",
+      "value": "x(6x + 15)"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "3x(2x − 5)",
+  "explanation": "Take out GCF 3x.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

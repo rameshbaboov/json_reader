@@ -1,0 +1,29 @@
+{
+  "id": "MATH_0003",
+  "calculator": false,
+  "topic": "Advanced Algebra",
+  "subtopic": "Exponential equations",
+  "skill": "Solve exponential equations by equating exponents",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "Solve for x: 5^(2x - 1) = 1/25.",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "-1/2",
+  "explanation": "Since 1/25 = 5^(-2), set 2x - 1 = -2 and solve to get x = -1/2.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

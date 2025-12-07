@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0090",
+  "calculator": true,
+  "topic": "Algebra",
+  "subtopic": "Exponential equations",
+  "skill": "Solve exponential equations by matching bases",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Solve for x: 3^(x + 1) = 81.",
+  "choices": [
+    {
+      "label": "A",
+      "value": "2"
+    },
+    {
+      "label": "B",
+      "value": "3"
+    },
+    {
+      "label": "C",
+      "value": "4"
+    },
+    {
+      "label": "D",
+      "value": "5"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "3",
+  "explanation": "81 = 3^4, so x + 1 = 4 and x = 3.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

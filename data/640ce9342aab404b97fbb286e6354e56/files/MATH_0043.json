@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0043",
+  "calculator": true,
+  "topic": "Advanced Algebra",
+  "subtopic": "Exponential decay",
+  "skill": "Model half-life with exponential functions",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "exponential"
+  ],
+  "stem": "A certain substance loses 30% of its mass every year. If the initial mass is M grams, which of the following gives the mass of the substance, in grams, after 5 years?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "M(0.7)^5"
+    },
+    {
+      "label": "B",
+      "value": "M(0.3)^5"
+    },
+    {
+      "label": "C",
+      "value": "0.7M + 5"
+    },
+    {
+      "label": "D",
+      "value": "M − 0.3^5"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "M(0.7)^5",
+  "explanation": "Losing 30% means 70% remains each year, so multiply by 0.7 each year: M(0.7)^5 after 5 years.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

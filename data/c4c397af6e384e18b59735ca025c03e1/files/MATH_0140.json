@@ -1,0 +1,27 @@
+{
+  "id": "MATH_0140",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Area",
+  "skill": "Find triangle area from base/height",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "A triangle has base 16 and height 9. Find its area.",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "72",
+  "explanation": "",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0022",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Systems of linear equations with parameters",
+  "skill": "Determine parameter values for infinitely many solutions",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "The system of equations kx - 4y = 8 and 3x - 12y = 24 has infinitely many solutions. What is the value of k?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "0"
+    },
+    {
+      "label": "B",
+      "value": "1"
+    },
+    {
+      "label": "C",
+      "value": "3"
+    },
+    {
+      "label": "D",
+      "value": "4"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "1",
+  "explanation": "For infinitely many solutions, the equations must be multiples: k/3 = -4/-12 = 1/3 and 8/24 = 1/3, so k = 1.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

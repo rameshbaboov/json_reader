@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0050",
+  "calculator": true,
+  "topic": "Geometry",
+  "subtopic": "Area of composite figures",
+  "skill": "Break a composite figure into basic shapes",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "area"
+  ],
+  "stem": "A rectangle has length 10 and width 6. A square of side length 4 is removed from one corner of the rectangle. What is the area of the remaining figure?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "36"
+    },
+    {
+      "label": "B",
+      "value": "44"
+    },
+    {
+      "label": "C",
+      "value": "52"
+    },
+    {
+      "label": "D",
+      "value": "60"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "44",
+  "explanation": "Rectangle area = 10×6 = 60. Removed square area = 4×4 = 16. Remaining area = 60 − 16 = 44.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

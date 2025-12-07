@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0220",
+  "calculator": true,
+  "topic": "Problem Solving and Data Analysis",
+  "subtopic": "Counting",
+  "skill": "Count outcomes using multiplication principle",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "counting"
+  ],
+  "stem": "A license plate consists of 3 letters followed by 2 digits. Letters can be any of the 26 letters of the alphabet, and digits can be any of the 10 digits 0–9. How many different license plates are possible?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "1757600",
+  "explanation": "Number of plates = 26^3 × 10^2 = 26·26·26·100 = 17,576 × 100 = 1,757,600.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

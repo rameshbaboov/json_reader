@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0016",
+  "calculator": false,
+  "topic": "Functions",
+  "subtopic": "Function composition",
+  "skill": "Evaluate composition of two functions at a point",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "Let f(x) = 2x - 1 and g(x) = x^2 + 3. What is the value of g(f(4))?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "27"
+    },
+    {
+      "label": "B",
+      "value": "45"
+    },
+    {
+      "label": "C",
+      "value": "52"
+    },
+    {
+      "label": "D",
+      "value": "67"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "52",
+  "explanation": "First f(4) = 2(4) − 1 = 7. Then g(7) = 7^2 + 3 = 49 + 3 = 52.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "MATH_0012",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Systems from word problems",
+  "skill": "Translate sum and difference into a system",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "The sum of two numbers is 25 and their difference is 7. What is the larger number?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "9"
+    },
+    {
+      "label": "B",
+      "value": "16"
+    },
+    {
+      "label": "C",
+      "value": "18"
+    },
+    {
+      "label": "D",
+      "value": "19"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "16",
+  "explanation": "Let the numbers be a and b with a > b. Then a + b = 25 and a − b = 7, so 2a = 32 and a = 16.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

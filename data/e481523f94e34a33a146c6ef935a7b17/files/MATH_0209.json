@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0209",
+  "calculator": true,
+  "topic": "Algebra",
+  "subtopic": "Exponential equations",
+  "skill": "Solve exponential equations",
+  "difficulty": "medium",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "exponential"
+  ],
+  "stem": "Solve for x: 7 · 3^x = 189.",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "3",
+  "explanation": "3^x = 189/7 = 27 = 3^3, so x = 3.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

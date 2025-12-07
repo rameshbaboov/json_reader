@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0059",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Pythagorean theorem",
+  "skill": "Find missing leg of right triangle",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "geometry"
+  ],
+  "stem": "In a right triangle, the hypotenuse is 17 and one leg is 8. What is the length of the other leg?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "15",
+  "explanation": "Let the other leg be b. Then 8^2 + b^2 = 17^2 → 64 + b^2 = 289 → b^2 = 225 → b = 15.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

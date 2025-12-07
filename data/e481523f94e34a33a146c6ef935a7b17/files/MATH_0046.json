@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0046",
+  "calculator": true,
+  "topic": "Problem Solving and Data Analysis",
+  "subtopic": "Mean and missing value",
+  "skill": "Use mean to find a missing data point",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "statistics"
+  ],
+  "stem": "The average (arithmetic mean) of five numbers is 14. Four of the numbers are 10, 12, 15, and 21. What is the fifth number?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "12",
+  "explanation": "The total is 5·14 = 70. The known sum is 10 + 12 + 15 + 21 = 58, so the fifth number is 70 − 58 = 12.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

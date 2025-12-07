@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0197",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Sequences",
+  "skill": "Find nth term",
+  "difficulty": "medium",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Arithmetic sequence: a₁=5, d=7. Find a₁₂.",
+  "choices": [
+    {
+      "label": "A",
+      "value": "75"
+    },
+    {
+      "label": "B",
+      "value": "82"
+    },
+    {
+      "label": "C",
+      "value": "85"
+    },
+    {
+      "label": "D",
+      "value": "90"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "82",
+  "explanation": "a₁₂=5+11×7=82.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

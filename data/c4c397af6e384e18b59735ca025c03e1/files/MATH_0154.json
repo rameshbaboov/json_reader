@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0154",
+  "calculator": false,
+  "topic": "Coordinate Geometry",
+  "subtopic": "Equations of lines",
+  "skill": "Find the equation of a line from two points",
+  "difficulty": "medium",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "coordinate"
+  ],
+  "stem": "What is the equation of the line that passes through the points (−1, 2) and (3, 10)?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "y = 2x + 4"
+    },
+    {
+      "label": "B",
+      "value": "y = 2x − 4"
+    },
+    {
+      "label": "C",
+      "value": "y = 4x + 2"
+    },
+    {
+      "label": "D",
+      "value": "y = 4x − 2"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "y = 2x + 4",
+  "explanation": "Slope = (10 − 2)/(3 − (−1)) = 8/4 = 2. Using (−1, 2): 2 = 2(−1) + b ⇒ b = 4, so y = 2x + 4.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

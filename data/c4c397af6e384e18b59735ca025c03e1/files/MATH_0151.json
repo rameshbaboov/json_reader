@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0151",
+  "calculator": false,
+  "topic": "Statistics and Probability",
+  "subtopic": "Binomial probability",
+  "skill": "Find probability of exactly k successes",
+  "difficulty": "medium",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "probability"
+  ],
+  "stem": "A fair coin is flipped 3 times. What is the probability that exactly 2 of the flips are heads?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "3/8",
+  "explanation": "Number of outcomes with 2 heads is C(3,2) = 3, total outcomes 8, so probability = 3/8.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

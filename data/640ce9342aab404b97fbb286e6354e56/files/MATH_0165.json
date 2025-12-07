@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0165",
+  "calculator": false,
+  "topic": "Coordinate Geometry",
+  "subtopic": "Slope",
+  "skill": "Find slope from two points",
+  "difficulty": "medium",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "coordinate"
+  ],
+  "stem": "What is the slope of the line that passes through the points (−2, 7) and (4, −5)?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "-2",
+  "explanation": "Slope = (−5 − 7)/(4 − (−2)) = −12/6 = −2.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0228",
+  "calculator": true,
+  "topic": "Statistics",
+  "subtopic": "Mean",
+  "skill": "Compute mean",
+  "difficulty": "easy",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "What is the mean of 12, 16, 20, and 24?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "18"
+    },
+    {
+      "label": "B",
+      "value": "20"
+    },
+    {
+      "label": "C",
+      "value": "22"
+    },
+    {
+      "label": "D",
+      "value": "24"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "18",
+  "explanation": "Sum=72/4=18.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-24"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

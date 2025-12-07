@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0111",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Rational equations",
+  "skill": "Solve a rational equation and interpret multiple solutions",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "rational"
+  ],
+  "stem": "Solve for x: 1/(x − 2) + 1/(x + 2) = 4/15. What is the greater solution for x?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "8",
+  "explanation": "Combine the fractions: (x + 2 + x − 2)/(x^2 − 4) = 2x/(x^2 − 4) = 4/15. So 30x = 4x^2 − 16 → 4x^2 − 30x − 16 = 0 → 2x^2 − 15x − 8 = 0. The solutions are x = (15 ± 17)/4 = 8 or −1/2. The greater solution is 8.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

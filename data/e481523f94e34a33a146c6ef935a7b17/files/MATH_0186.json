@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0186",
+  "calculator": false,
+  "topic": "Functions",
+  "subtopic": "Evaluation",
+  "skill": "Evaluate function",
+  "difficulty": "easy",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "If f(x)=3x−2, what is f(5)?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "11"
+    },
+    {
+      "label": "B",
+      "value": "13"
+    },
+    {
+      "label": "C",
+      "value": "15"
+    },
+    {
+      "label": "D",
+      "value": "17"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "13",
+  "explanation": "3×5−2=15−2=13.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

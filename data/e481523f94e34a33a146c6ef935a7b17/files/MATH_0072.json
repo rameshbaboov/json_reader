@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0072",
+  "calculator": false,
+  "topic": "Geometry",
+  "subtopic": "Parallel lines",
+  "skill": "Use transversal angle relationships",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Two parallel lines are cut by a transversal. If one interior angle is 65°, what is the measure of the adjacent interior angle on the same side?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "65°"
+    },
+    {
+      "label": "B",
+      "value": "115°"
+    },
+    {
+      "label": "C",
+      "value": "125°"
+    },
+    {
+      "label": "D",
+      "value": "180°"
+    }
+  ],
+  "correct_choice": "B",
+  "answer_value": "115",
+  "explanation": "Same-side interior angles sum 180°.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

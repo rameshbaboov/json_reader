@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0061",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Linear equations",
+  "skill": "Solve multi-step linear equation",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Solve for x: 4(2x − 3) − 5 = 3x + 7.",
+  "choices": [
+    {
+      "label": "A",
+      "value": "19/5"
+    },
+    {
+      "label": "B",
+      "value": "21/5"
+    },
+    {
+      "label": "C",
+      "value": "24/5"
+    },
+    {
+      "label": "D",
+      "value": "27/5"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "24/5",
+  "explanation": "4(2x − 3) − 5 = 8x − 12 − 5 = 8x − 17. Set 8x − 17 = 3x + 7 → 5x = 24 → x = 24/5.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

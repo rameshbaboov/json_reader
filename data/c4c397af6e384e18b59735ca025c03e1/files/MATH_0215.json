@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0215",
+  "calculator": true,
+  "topic": "Problem Solving and Data Analysis",
+  "subtopic": "Mixture problems",
+  "skill": "Dilute concentration using equation",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "mixture"
+  ],
+  "stem": "A tank contains 30 liters of a 20% salt solution. How many liters of pure water must be added to obtain a 15% salt solution?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "10",
+  "explanation": "Salt amount stays 0.20·30 = 6 liters. Let x be liters of water added. New volume = 30 + x. 6/(30 + x) = 0.15 ⇒ 6 = 0.15(30 + x) = 4.5 + 0.15x ⇒ 1.5 = 0.15x ⇒ x = 10.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

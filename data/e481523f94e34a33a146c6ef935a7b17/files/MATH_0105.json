@@ -1,0 +1,45 @@
+{
+  "id": "MATH_0105",
+  "calculator": true,
+  "topic": "Geometry",
+  "subtopic": "Similar triangles",
+  "skill": "Use similarity to find unknown side",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math",
+    "geometry"
+  ],
+  "stem": "Two similar triangles have corresponding side lengths 5 cm and 8 cm in the smaller triangle that correspond to 15 cm and x cm in the larger triangle. What is the value of x?",
+  "choices": [
+    {
+      "label": "A",
+      "value": "20"
+    },
+    {
+      "label": "B",
+      "value": "22"
+    },
+    {
+      "label": "C",
+      "value": "24"
+    },
+    {
+      "label": "D",
+      "value": "26"
+    }
+  ],
+  "correct_choice": "C",
+  "answer_value": "24",
+  "explanation": "Scale factor is 15/5 = 3. So x = 8·3 = 24.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "MATH_0207",
+  "calculator": true,
+  "topic": "Statistics",
+  "subtopic": "Mean",
+  "skill": "Use mean to find missing value",
+  "difficulty": "easy",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "statistics"
+  ],
+  "stem": "Three numbers have an average (arithmetic mean) of 14. If two of the numbers are 10 and 15, what is the third number?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "17",
+  "explanation": "Total = 3·14 = 42. Known sum = 10 + 15 = 25. Third number = 42 − 25 = 17.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

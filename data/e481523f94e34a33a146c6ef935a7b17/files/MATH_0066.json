@@ -1,0 +1,29 @@
+{
+  "id": "MATH_0066",
+  "calculator": false,
+  "topic": "Functions",
+  "subtopic": "Function composition",
+  "skill": "Evaluate composition of two functions at a point",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math",
+    "practice",
+    "hard"
+  ],
+  "stem": "If f(x) = 3x − 2 and g(x) = x^2 + 3, what is g(f(4))?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "103",
+  "explanation": "f(4) = 3·4 − 2 = 10, and g(10) = 10^2 + 3 = 103.",
+  "source": {
+    "author": "internal",
+    "version": 2,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

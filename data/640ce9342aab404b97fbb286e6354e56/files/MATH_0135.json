@@ -1,0 +1,27 @@
+{
+  "id": "MATH_0135",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Inequalities",
+  "skill": "Solve and express integer solution count",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "How many integer x satisfy 1 < 4x−3 ≤ 17?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "5",
+  "explanation": "",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

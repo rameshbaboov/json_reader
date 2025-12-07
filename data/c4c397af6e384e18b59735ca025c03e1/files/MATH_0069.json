@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0069",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Quadratics",
+  "skill": "Solve quadratic by completing square",
+  "difficulty": "hard",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Solve x^2 + 6x + 5 = 0.",
+  "choices": [
+    {
+      "label": "A",
+      "value": "x = −1 or x = −5"
+    },
+    {
+      "label": "B",
+      "value": "x = −2 or x = −4"
+    },
+    {
+      "label": "C",
+      "value": "x = 1 or x = 5"
+    },
+    {
+      "label": "D",
+      "value": "x = −3 ± √4"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "-1,-5",
+  "explanation": "Factor (x+1)(x+5).",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}

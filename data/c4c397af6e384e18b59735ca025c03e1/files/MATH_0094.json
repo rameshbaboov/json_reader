@@ -1,0 +1,27 @@
+{
+  "id": "MATH_0094",
+  "calculator": true,
+  "topic": "Geometry",
+  "subtopic": "Circles",
+  "skill": "Find area of sector",
+  "difficulty": "hard",
+  "question_type": "grid_in",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "A circle has radius 10. What is the area of a 72° sector?",
+  "choices": [],
+  "correct_choice": null,
+  "answer_value": "200π/5",
+  "explanation": "Area = (θ/360)(πr^2) = 72/360 · 100π = 20π.",
+  "review": {
+    "status": "draft",
+    "flags": []
+  },
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-22"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "MATH_0194",
+  "calculator": false,
+  "topic": "Algebra",
+  "subtopic": "Radicals",
+  "skill": "Simplify radicals",
+  "difficulty": "easy",
+  "question_type": "multiple_choice",
+  "tags": [
+    "sat",
+    "math"
+  ],
+  "stem": "Simplify √18.",
+  "choices": [
+    {
+      "label": "A",
+      "value": "3√2"
+    },
+    {
+      "label": "B",
+      "value": "6√3"
+    },
+    {
+      "label": "C",
+      "value": "2√3"
+    },
+    {
+      "label": "D",
+      "value": "9√2"
+    }
+  ],
+  "correct_choice": "A",
+  "answer_value": "3√2",
+  "explanation": "18=9·2 so √18=3√2.",
+  "source": {
+    "author": "internal",
+    "version": 1,
+    "created_at": "2025-11-23"
+  },
+  "review": {
+    "status": "draft",
+    "flags": []
+  }
+}
